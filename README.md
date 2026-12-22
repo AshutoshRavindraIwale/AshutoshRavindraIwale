@@ -1,7 +1,5 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-  <img src="header-light.svg" alt="Ashutosh Iwale, Technical Program Manager, AI agents and open source">
-</picture>
+![Ashutosh Iwale, Technical Program Manager, AI agents and open source](header-light.svg#gh-light-mode-only)
+![Ashutosh Iwale, Technical Program Manager, AI agents and open source](header-dark.svg#gh-dark-mode-only)
 
 I run AI programs end to end, and I build enough to work closely with engineers. Currently Technical Program Manager and Head of Fellowship at the Foundation for Agentic Networks, the nonprofit leading the open-source arm of [Project NANDA](https://projnanda.github.io/projnanda/#/).
 
