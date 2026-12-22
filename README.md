@@ -1,33 +1,20 @@
-# Hey there, curious mind! I'm Ashutosh
-Welcome to my GitHub space—where ideas turn into code and curiosity drives innovation. Whether you're here to explore projects, collaborate, or just take a peek, you're in the right place. Dive in and let's build something impactful together!
+# Ashutosh Iwale
+**Technical Program Manager, AI agents and open source** | Boston
 
-## About Me
-I am highly adaptable, whether it's embracing new technologies, managing teams, cooking, or building infrastructure for the Internet of AI agents. Currently, I am passionate about building distributed systems, leading software development teams, and exploring how existing technologies can be leveraged to create tomorrow's agentic web. In this future, you and I will have digital twins, easily discoverable by billions of agents hosted across the internet.
+I run AI programs end to end, and I build enough to work closely with engineers.
 
-## What I'm Currently Working On
-- **Project Nanda**: Creating the infrastructure and governance for the Open Agentic Web, enabling secure, scalable collaboration among trillions of AI agents. It focuses on agent discovery, interoperability, and responsible coordination across organizations. Check out this link for more info : https://projnanda.github.io/projnanda/#/
+### Programs I've run
+- **Project NANDA Fellowship:** designed the program and delivered 2 cohorts, from hiring to closeout
+- **Project NANDA Hackathon, Washington DC:** core organizer and technical challenge designer, 100+ participants
+- **AI child safety sandbox:** led 2 engineers building a testing platform for AI toys
 
-## 🛠️ Technologies & Tools
-- **Languages**: Python, JavaScript, MATLAB, Java
-- **AI/ML**: TensorFlow, PyTorch, Scikit-learn, Computer Vision, NLP
-- **Web Development**: React, Node.js, HTML/CSS, REST APIs
-- **Databases**: PostgreSQL, MongoDB, MySQL
-- **Tools**: Git, Docker, AWS, Jupyter Notebooks
+### Things I've built
+- **[PromptForge](https://github.com/AshutoshRavindraIwale/promptforge):** scores and rewrites prompts across 12 frameworks (Next.js, Supabase, Claude)
+- **[Persistent Research Agent](https://github.com/AshutoshRavindraIwale/persistent-research-agent-Harness):** an agent that picks up where it left off after a restart (Python)
+- **[Dev Playbook](https://ashutoshravindraiwale.github.io/dev-playbook):** my guide to taking software from requirements to release
+- **MIT Spot Tool** (private): AI idea generation tool used by 350+ entrepreneurs in an MIT class
 
-## Featured Projects
-- **MIT SPOT TOOL (Private repository)**: Develop an idea-generating tool that leverages the capabilities of AI and the Spot-probe framework. This tool has been instrumental in assisting over 350 entrepreneurs at MIT’s class: https://aiforimpact.github.io/fall25.html
+### Now
+Technical Program Manager at the Foundation for Agentic Networks, the nonprofit leading the open-source arm of [Project NANDA](https://projnanda.github.io/projnanda/#/).
 
-- **Startup-Swift (Private repository)**: This tool serves as an ATS for startup applications. It assists in identifying startups that align with the goals of C10 Labs. The tool utilizes AI to perform a preliminary scan through 200 startups interested in participating in the cohort: https://www.c10labs.com/
-
-## Personal projects
-- **DocuMind-AI**: Intelligent document processing system using advanced NLP
-- **Netflix Context Agent**: Smart recommendation system with contextual understanding
-- **Multi-Agent Financial Analysis**: Collaborative AI system for financial data analysis
-- **Garbage Classification Project**: Computer vision solution for waste management
-- **Robot Sensing & Navigation**: MATLAB-based autonomous navigation system
-
-## 🤝 Let's Connect
-- 💼 LinkedIn: [ashutosh-iwale](https://www.linkedin.com/in/ashutosh-iwale)
-
-
-- **Fun Fact** : In the past two years, I’ve excelled as a Software Developer, AI Mentor, Program Manager, and AI Engineer—continuously expanding my expertise to drive impactful innovations.
+[LinkedIn](https://www.linkedin.com/in/ashutosh-iwale)
